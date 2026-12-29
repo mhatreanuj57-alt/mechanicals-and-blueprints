@@ -1,0 +1,8 @@
+{
+  "topic": "Edge direction",
+  "setup": "Local graph creator with nodes A, B and C and a disposable figure",
+  "exercise": "Connect A to B with a directed edge",
+  "expect": "The arrow ends at B",
+  "variant": "Compact layout",
+  "verify": "At 360 CSS pixels, check that every required action remains reachable without overlapping labels."
+}
