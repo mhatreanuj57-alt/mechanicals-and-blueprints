@@ -1,0 +1,8 @@
+{
+  "topic": "Embedding",
+  "setup": "Local graph creator with nodes A, B and C and a disposable figure",
+  "exercise": "Render the same model in a test custom element",
+  "expect": "The embedded graph preserves relationships",
+  "variant": "Compact layout",
+  "verify": "At 360 CSS pixels, check that every required action remains reachable without overlapping labels."
+}
