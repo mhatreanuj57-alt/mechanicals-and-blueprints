@@ -1,0 +1,8 @@
+{
+  "topic": "Isolated node",
+  "setup": "Local graph creator with nodes A, B and C and a disposable figure",
+  "exercise": "Keep C disconnected",
+  "expect": "C remains visible without an invented link",
+  "variant": "Repeat visit",
+  "verify": "Leave the view and return twice. Check for duplicate items, stale selections and doubled event handlers."
+}
