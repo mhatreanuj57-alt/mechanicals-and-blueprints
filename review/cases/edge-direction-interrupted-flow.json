@@ -1,0 +1,8 @@
+{
+  "topic": "Edge direction",
+  "setup": "Local graph creator with nodes A, B and C and a disposable figure",
+  "exercise": "Connect A to B with a directed edge",
+  "expect": "The arrow ends at B",
+  "variant": "Interrupted flow",
+  "verify": "Switch to another view midway and return. Confirm that partial work is never presented as complete."
+}
