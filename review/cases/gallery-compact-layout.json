@@ -1,0 +1,8 @@
+{
+  "topic": "Gallery",
+  "setup": "Local graph creator with nodes A, B and C and a disposable figure",
+  "exercise": "Open a sample figure then return",
+  "expect": "The intended gallery selection can be found again",
+  "variant": "Compact layout",
+  "verify": "At 360 CSS pixels, check that every required action remains reachable without overlapping labels."
+}
