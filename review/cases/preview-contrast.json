@@ -1,0 +1,8 @@
+{
+  "topic": "Preview",
+  "setup": "Local graph creator with nodes A, B and C and a disposable figure",
+  "exercise": "Compare the editor graph with its rendered figure",
+  "expect": "Node counts and labels agree",
+  "variant": "Contrast",
+  "verify": "Inspect the result in grayscale. Make sure status is identifiable without relying on color alone."
+}
