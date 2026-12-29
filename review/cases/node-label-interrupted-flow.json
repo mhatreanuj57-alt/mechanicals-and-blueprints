@@ -1,0 +1,8 @@
+{
+  "topic": "Node label",
+  "setup": "Local graph creator with nodes A, B and C and a disposable figure",
+  "exercise": "Rename A to Source",
+  "expect": "The preview uses the new label",
+  "variant": "Interrupted flow",
+  "verify": "Switch to another view midway and return. Confirm that partial work is never presented as complete."
+}
