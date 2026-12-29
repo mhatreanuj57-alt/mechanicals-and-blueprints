@@ -1,0 +1,8 @@
+{
+  "topic": "Isolated node",
+  "setup": "Local graph creator with nodes A, B and C and a disposable figure",
+  "exercise": "Keep C disconnected",
+  "expect": "C remains visible without an invented link",
+  "variant": "Slow render",
+  "verify": "Throttle CPU before starting. Verify that the initial interaction is handled once and the final result replaces any loading state."
+}
