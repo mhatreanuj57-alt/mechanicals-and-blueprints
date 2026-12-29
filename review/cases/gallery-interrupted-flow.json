@@ -1,0 +1,8 @@
+{
+  "topic": "Gallery",
+  "setup": "Local graph creator with nodes A, B and C and a disposable figure",
+  "exercise": "Open a sample figure then return",
+  "expect": "The intended gallery selection can be found again",
+  "variant": "Interrupted flow",
+  "verify": "Switch to another view midway and return. Confirm that partial work is never presented as complete."
+}
