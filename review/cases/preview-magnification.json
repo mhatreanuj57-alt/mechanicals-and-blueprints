@@ -1,0 +1,8 @@
+{
+  "topic": "Preview",
+  "setup": "Local graph creator with nodes A, B and C and a disposable figure",
+  "exercise": "Compare the editor graph with its rendered figure",
+  "expect": "Node counts and labels agree",
+  "variant": "Magnification",
+  "verify": "At 200% zoom, check that the result and its identifying label remain readable together."
+}
