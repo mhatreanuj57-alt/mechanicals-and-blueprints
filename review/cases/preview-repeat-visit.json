@@ -1,0 +1,8 @@
+{
+  "topic": "Preview",
+  "setup": "Local graph creator with nodes A, B and C and a disposable figure",
+  "exercise": "Compare the editor graph with its rendered figure",
+  "expect": "Node counts and labels agree",
+  "variant": "Repeat visit",
+  "verify": "Leave the view and return twice. Check for duplicate items, stale selections and doubled event handlers."
+}
