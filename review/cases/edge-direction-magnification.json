@@ -1,0 +1,8 @@
+{
+  "topic": "Edge direction",
+  "setup": "Local graph creator with nodes A, B and C and a disposable figure",
+  "exercise": "Connect A to B with a directed edge",
+  "expect": "The arrow ends at B",
+  "variant": "Magnification",
+  "verify": "At 200% zoom, check that the result and its identifying label remain readable together."
+}
