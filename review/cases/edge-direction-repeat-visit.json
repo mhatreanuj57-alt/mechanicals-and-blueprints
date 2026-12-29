@@ -1,0 +1,8 @@
+{
+  "topic": "Edge direction",
+  "setup": "Local graph creator with nodes A, B and C and a disposable figure",
+  "exercise": "Connect A to B with a directed edge",
+  "expect": "The arrow ends at B",
+  "variant": "Repeat visit",
+  "verify": "Leave the view and return twice. Check for duplicate items, stale selections and doubled event handlers."
+}
