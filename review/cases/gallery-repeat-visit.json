@@ -1,0 +1,8 @@
+{
+  "topic": "Gallery",
+  "setup": "Local graph creator with nodes A, B and C and a disposable figure",
+  "exercise": "Open a sample figure then return",
+  "expect": "The intended gallery selection can be found again",
+  "variant": "Repeat visit",
+  "verify": "Leave the view and return twice. Check for duplicate items, stale selections and doubled event handlers."
+}
