@@ -1,0 +1,8 @@
+{
+  "topic": "Embedding",
+  "setup": "Local graph creator with nodes A, B and C and a disposable figure",
+  "exercise": "Render the same model in a test custom element",
+  "expect": "The embedded graph preserves relationships",
+  "variant": "Magnification",
+  "verify": "At 200% zoom, check that the result and its identifying label remain readable together."
+}
