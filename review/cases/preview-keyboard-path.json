@@ -1,0 +1,8 @@
+{
+  "topic": "Preview",
+  "setup": "Local graph creator with nodes A, B and C and a disposable figure",
+  "exercise": "Compare the editor graph with its rendered figure",
+  "expect": "Node counts and labels agree",
+  "variant": "Keyboard path",
+  "verify": "Use only Tab, Shift+Tab and activation keys. Verify visible focus and a route back to the starting control."
+}
