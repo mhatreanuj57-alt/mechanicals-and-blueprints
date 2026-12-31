@@ -11,3 +11,9 @@ Check that shape, labels or stroke styles distinguish the current node from comp
 Reach the first interactive control by Tab and advance the example without a pointer.
 
 Keep focus visible after each redraw and check that the next action remains reachable.
+
+## Check long labels
+
+Replace a short node label with a multiword description in the creator.
+
+Inspect both the label bounds and adjacent arrowheads at mobile width.
