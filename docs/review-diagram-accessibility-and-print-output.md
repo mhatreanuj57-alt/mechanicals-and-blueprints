@@ -23,3 +23,9 @@ Inspect both the label bounds and adjacent arrowheads at mobile width.
 Open print preview with a captioned example near a page boundary.
 
 Check that the diagram, legend and explanatory caption remain understandable together.
+
+## Check a static explanation
+
+Read the text alternative without looking at the graphic.
+
+A reader should be able to name the start node, describe the relationship and state the final result.
