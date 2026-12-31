@@ -17,3 +17,9 @@ Keep focus visible after each redraw and check that the next action remains reac
 Replace a short node label with a multiword description in the creator.
 
 Inspect both the label bounds and adjacent arrowheads at mobile width.
+
+## Inspect print pagination
+
+Open print preview with a captioned example near a page boundary.
+
+Check that the diagram, legend and explanatory caption remain understandable together.
