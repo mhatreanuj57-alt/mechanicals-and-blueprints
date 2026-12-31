@@ -17,3 +17,9 @@ List every edge whose source or target no longer exists before investigating lay
 Model a single directed edge from A to B and inspect both the preview and explanation.
 
 The arrowhead belongs at B. The narration should describe the same direction.
+
+## Trace an isolated vertex
+
+Add a disconnected node to a connected example.
+
+Check that it remains visible and is not accidentally counted as reachable from the original component.
