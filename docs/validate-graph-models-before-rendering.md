@@ -11,3 +11,9 @@ Trace each incident edge by ID. Renaming a label should not redirect a connectio
 Remove one vertex from a copy of a three-node path while retaining its edges.
 
 List every edge whose source or target no longer exists before investigating layout.
+
+## Preserve arrow direction
+
+Model a single directed edge from A to B and inspect both the preview and explanation.
+
+The arrowhead belongs at B. The narration should describe the same direction.
