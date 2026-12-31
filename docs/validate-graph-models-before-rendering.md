@@ -23,3 +23,9 @@ The arrowhead belongs at B. The narration should describe the same direction.
 Add a disconnected node to a connected example.
 
 Check that it remains visible and is not accidentally counted as reachable from the original component.
+
+## Reconcile step state
+
+Advance a traversal by one step and record its frontier, visited set and highlighted node.
+
+Moving back should restore all three values together. A changed label alone is insufficient.
